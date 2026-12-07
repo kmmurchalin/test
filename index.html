@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BoiGhor</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- নেভিগেশন (জাভাস্ক্রিপ্ট দিয়ে ভরা হয়) -->
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home" data-i18n="home"></a></li>
+        <li><a href="#books" data-i18n="books"></a></li>
+        <li><a href="#books" data-i18n="exchange"></a></li>
+        <li><a href="#books" data-i18n="freePdf"></a></li>
+        <li><a href="#contact" data-i18n="contact"></a></li>
+      </ul>
+
+      <div class="nav-right" id="nav-right"></div>
+    </nav>
+
+    <!-- হোম / হিরো -->
+    <section class="hero" id="home">
+      <svg viewBox="0 0 620 360" class="illus">
+              <!-- পেছনের হালকা আকৃতি -->
+              <ellipse class="hero-glow" cx="310" cy="190" rx="300" ry="170" />
+
+              <!-- টেবিল -->
+              <rect x="0" y="332" width="620" height="12" fill="#3b2159" />
+              <rect x="0" y="344" width="620" height="10" fill="#2a1740" />
+
+              <!-- ল্যাম্পের আলো -->
+              <polygon points="143,177 257,104 420,330 215,330" fill="#fff1b8" opacity="0.3" />
+
+              <!-- ===== ল্যাম্প ===== -->
+              <g transform="translate(-70 -20) scale(0.67)">
+                <!-- গোড়া -->
+                <path
+                  d="M135 495 V513 Q135 532 245 532 Q355 532 355 513 V495 Z"
+                  fill="#c97a1a"
+                />
+                <ellipse cx="245" cy="495" rx="110" ry="27" fill="#f5a623" />
+                <ellipse cx="245" cy="494" rx="96" ry="20" fill="none" stroke="#ffd27a" stroke-width="4" opacity="0.8" />
+
+                <!-- গোড়ার কলার -->
+                <path d="M204 470 V482 Q204 494 232 494 Q260 494 260 482 V470 Z" fill="#c97a1a" />
+                <ellipse cx="232" cy="470" rx="28" ry="9" fill="#e8902e" />
+                <ellipse cx="232" cy="468" rx="16" ry="5" fill="#ffd27a" />
+
+                <!-- সোজা ডাঁটি -->
+                <rect x="222" y="285" width="20" height="185" fill="#e8902e" />
+                <rect x="226" y="285" width="5" height="185" fill="#ffd27a" />
+                <rect x="239" y="285" width="3" height="185" fill="#c97a1a" />
+
+                <!-- হেলানো হাত -->
+                <line x1="230" y1="270" x2="312" y2="150" stroke="#c97a1a" stroke-width="22" stroke-linecap="round" />
+                <line x1="230" y1="270" x2="312" y2="150" stroke="#f5a623" stroke-width="14" stroke-linecap="round" />
+                <line x1="226" y1="266" x2="306" y2="150" stroke="#ffd27a" stroke-width="3" stroke-linecap="round" />
+
+                <!-- জোড়া -->
+                <circle cx="230" cy="270" r="19" fill="#c97a1a" />
+                <circle cx="230" cy="270" r="14" fill="#f5a623" />
+                <circle cx="230" cy="270" r="8" fill="#fffbe6" />
+
+                <!-- উপরের ছোট টুপি -->
+                <line x1="300" y1="112" x2="314" y2="130" stroke="#c97a1a" stroke-width="14" stroke-linecap="round" />
+
+                <!-- সংযোগ বক্স -->
+                <g transform="translate(327 140) rotate(35)">
+                  <rect x="-28" y="-26" width="56" height="50" rx="12" fill="#c97a1a" />
+                  <rect x="-22" y="-20" width="44" height="38" rx="9" fill="#f5a623" />
+                  <rect x="-16" y="-14" width="10" height="26" rx="4" fill="#ffd27a" opacity="0.8" />
+                </g>
+
+                <!-- শেড (গম্বুজ) -->
+                <g transform="translate(403 240) rotate(-33)">
+                  <path d="M-100 0 Q-100 -98 0 -98 Q100 -98 100 0 Z" fill="#f5a623" />
+                  <path d="M-100 0 Q-100 -98 0 -98 Q100 -98 100 0" fill="none" stroke="#c97a1a" stroke-width="5" />
+                  <path d="M-84 -8 Q-84 -78 -8 -84" fill="none" stroke="#ffd27a" stroke-width="6" stroke-linecap="round" />
+                  <!-- শেডের মুখ -->
+                  <ellipse cx="0" cy="0" rx="100" ry="26" fill="#c97a1a" />
+                  <ellipse cx="0" cy="1" rx="92" ry="21" fill="#ffe9a3" />
+                  <!-- বাল্বের আলো -->
+                  <ellipse cx="0" cy="3" rx="56" ry="13" fill="#fffbe6" />
+                </g>
+              </g>
+
+              <!-- হৃদয় -->
+              <path transform="translate(292 168) scale(1)" d="M0 -4 C -8 -16, -24 -4, 0 16 C 24 -4, 8 -16, 0 -4 Z" fill="#e53935" />
+              <path transform="translate(328 138) scale(0.75)" d="M0 -4 C -8 -16, -24 -4, 0 16 C 24 -4, 8 -16, 0 -4 Z" fill="#e53935" />
+              <path transform="translate(268 196) scale(0.55)" d="M0 -4 C -8 -16, -24 -4, 0 16 C 24 -4, 8 -16, 0 -4 Z" fill="#e53935" />
+
+              <!-- ===== বইয়ের স্তূপ ===== -->
+              <rect x="150" y="294" width="220" height="38" rx="4" fill="#5b3a8c" />
+              <rect x="160" y="300" width="208" height="26" fill="#f3ead8" />
+              <rect x="150" y="294" width="12" height="38" rx="3" fill="#3b2159" />
+              <line x1="166" y1="308" x2="366" y2="308" stroke="#d9cdb4" stroke-width="1.5" />
+              <line x1="166" y1="316" x2="366" y2="316" stroke="#d9cdb4" stroke-width="1.5" />
+
+              <rect x="168" y="258" width="190" height="36" rx="4" fill="#8e5fc0" />
+              <rect x="178" y="264" width="178" height="24" fill="#f3ead8" />
+              <rect x="168" y="258" width="12" height="36" rx="3" fill="#6a3f9b" />
+              <line x1="184" y1="272" x2="354" y2="272" stroke="#d9cdb4" stroke-width="1.5" />
+              <line x1="184" y1="280" x2="354" y2="280" stroke="#d9cdb4" stroke-width="1.5" />
+
+              <rect x="186" y="224" width="160" height="34" rx="4" fill="#3b2159" />
+              <rect x="196" y="230" width="148" height="22" fill="#f3ead8" />
+              <rect x="186" y="224" width="12" height="34" rx="3" fill="#2a1740" />
+              <rect x="200" y="238" width="120" height="3" fill="#d9cdb4" />
+              <rect x="200" y="245" width="90" height="3" fill="#d9cdb4" />
+
+              <!-- ===== চায়ের কাপ ===== -->
+              <ellipse cx="452" cy="330" rx="54" ry="8" fill="#e3d9ec" />
+              <path
+                d="M488 284 Q516 282 512 302 Q508 318 484 314"
+                stroke="#1f6f6b"
+                stroke-width="8"
+                stroke-linecap="round"
+                fill="none"
+              />
+              <path d="M414 272 H490 Q490 326 452 326 Q414 326 414 272 Z" fill="#1f6f6b" />
+              <ellipse cx="452" cy="272" rx="38" ry="8" fill="#2a8f8a" />
+              <ellipse cx="452" cy="273" rx="32" ry="5" fill="#c98b5a" />
+
+              <path d="M436 258 q-10 -14 0 -26 q10 -12 0 -26" stroke="#b8c4cc" stroke-width="3.5" stroke-linecap="round" fill="none" />
+              <path d="M458 258 q-10 -14 0 -26 q10 -12 0 -26" stroke="#b8c4cc" stroke-width="3.5" stroke-linecap="round" fill="none" />
+
+              <!-- ===== খোলা বই ===== -->
+              <path d="M512 336 Q540 314 568 326 L568 340 Q540 330 512 344 Z" fill="#f3ead8" />
+              <path d="M568 326 Q596 314 620 336 L620 344 Q596 330 568 340 Z" fill="#ffffff" />
+              <path d="M512 344 Q540 330 568 340 Q596 330 620 344" stroke="#4b2a6b" stroke-width="2.5" fill="none" />
+              <line x1="522" y1="334" x2="556" y2="336" stroke="#d9cdb4" stroke-width="1.5" />
+              <line x1="580" y1="336" x2="610" y2="340" stroke="#d9cdb4" stroke-width="1.5" />
+            </svg>
+
+      <div class="hero-text">
+        <h1><span id="hero-name"></span> <span>Book Store</span></h1>
+        <p data-i18n="heroDesc"></p>
+        <a href="#books" class="read-btn" data-i18n="browse"></a>
+      </div>
+    </section>
+
+    <!-- সার্চ, কাউন্টার, ট্যাব, ফিল্টার -->
+    <section class="search-area" id="books">
+      <input class="search-input" id="search" type="text" />
+
+      <div class="stats" id="stats"></div>
+
+      <div class="top-row">
+        <div class="tabs" id="tabs"></div>
+        <button class="add-main-btn" id="add-main-btn" data-i18n="addBook"></button>
+      </div>
+
+      <div class="filters">
+        <select id="category-select"></select>
+        <input type="number" id="max-price" />
+        <select id="sort-select"></select>
+      </div>
+    </section>
+
+    <!-- বইয়ের কার্ড -->
+    <main class="grid" id="grid"></main>
+
+    <!-- পপআপ (ফর্ম / বিস্তারিত / সাইন ইন) এখানে আসে -->
+    <div id="modal-root"></div>
+
+    <footer class="footer" id="contact" data-i18n="footer"></footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
